@@ -1,0 +1,5 @@
+Hello This my first text file 
+python makes file handling 
+This line is added to the end withoud deleiting text 
+appended new lineThis line is added to the end withoud deleiting text 
+appended new line
